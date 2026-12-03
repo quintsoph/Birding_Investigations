@@ -1,0 +1,5 @@
+# Python dependencies for scripts/build_avian_dataset.py
+# No third-party packages required — only the standard library is used.
+# (urllib, json, os, time, datetime, typing)
+#
+# Python >= 3.10 recommended (uses built-in union type hints in type aliases).
