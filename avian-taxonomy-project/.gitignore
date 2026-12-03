@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Generated dataset (re-run the script to regenerate)
+public/data/birds.json
+
+# Environment & secrets
+.env
+.env.local
+.env.*.local
+
+# Editor / OS
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/settings.json
+
+# TypeScript build info
+*.tsbuildinfo
